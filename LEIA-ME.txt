@@ -1,0 +1,42 @@
+SHARK TRAINING — PACOTE COMPLETO PARA REPOSITÓRIO NOVO
+=====================================================
+
+ESTE ZIP JÁ ESTÁ ORGANIZADO PARA PUBLICAÇÃO NO GITHUB PAGES.
+Envie o CONTEÚDO desta pasta para a raiz do repositório, não envie o ZIP compactado.
+
+RECURSOS INCLUÍDOS
+- Musculação com plano semanal, séries, cargas e progresso.
+- Sessão extra, histórico, evolução e configurações.
+- Cárdio separado: corrida, caminhada, ciclismo e bicicleta ergométrica.
+- GPS com registro de rota, distância, duração, ritmo e velocidade.
+- Mapa escuro e camada de satélite.
+- Detector corporal com câmera, esqueleto em tempo real e exercícios de agachamento, flexão, abdominal, prancha e afundo.
+- Backup/importação de dados, quando disponível na interface.
+- PWA instalável, manifest, service worker e ícones.
+- Logo SHARK atualizada: lettering integrado à silhueta de tubarão, com acabamento escuro e acentos roxos e verdes.
+
+PUBLICAR NO GITHUB PAGES
+1. Extraia este ZIP no celular ou computador.
+2. Abra o repositório novo no GitHub.
+3. Toque em Add file > Upload files.
+4. Envie TODOS os arquivos e imagens desta pasta para a raiz do repositório.
+5. Faça Commit changes.
+6. Abra Settings > Pages.
+7. Em Build and deployment, selecione Deploy from a branch, branch main e pasta /(root).
+8. Salve e aguarde a publicação. Abra o endereço HTTPS gerado.
+
+IMPORTANTE SOBRE DADOS
+O endereço novo do GitHub Pages terá armazenamento local separado do site antigo. Exporte o backup no app antigo antes de migrar e importe no novo, se o formato for compatível. Não apague o repositório antigo até confirmar que o novo funciona e que seus dados foram recuperados.
+
+REQUISITOS E LIMITAÇÕES
+- Câmera e GPS exigem HTTPS e permissões do navegador.
+- O detector carrega MediaPipe e o modelo pela internet; a qualidade depende de iluminação, enquadramento e visibilidade do corpo. A contagem é uma estimativa e não substitui orientação profissional.
+- O mapa e seus tiles dependem de internet.
+- Para manter o GPS ativo, deixe a página aberta e a tela ligada; o Android pode suspender PWAs em segundo plano.
+- Recursos externos (MediaPipe, Leaflet, CARTO/OpenStreetMap e Esri) dependem da disponibilidade e dos termos dos respectivos provedores.
+
+VALIDAÇÃO DESTE PACOTE
+- Integridade do ZIP verificada.
+- Sintaxe do JavaScript inline verificada.
+- Ícones PWA regenerados a partir da nova logo.
+- Não foi realizado teste funcional em aparelho físico nesta etapa.
